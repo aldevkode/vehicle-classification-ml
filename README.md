@@ -1,6 +1,6 @@
 # Vehicle Classification (UCI Statlog Dataset)
 
-Multiclass (k=4) classification of vehicle silhouettes using classical ML models and ensemble methods.
+Multiclass classification of vehicle silhouettes (4 classes) using classical ML models and ensemble methods.
 
 Dataset: UCI Statlog (Vehicle Silhouettes)  
 Samples: 845  
@@ -45,6 +45,4 @@ Python · NumPy · Pandas · scikit-learn · Matplotlib
 
 ## Skills Demonstrated
 
-Data preprocessing · Feature scaling · Cross-validation ·  
-Hyperparameter tuning · Ensemble methods · Boosting ·  
-PCA · ROC analysis · Learning curve evaluation
+Data preprocessing · Feature scaling · Cross-validation ·  Hyperparameter tuning · Ensemble methods · Boosting ·  PCA · ROC analysis · Learning curve evaluation
